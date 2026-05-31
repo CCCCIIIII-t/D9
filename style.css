@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.fa-earlybirds {
+  display: inline-block;
+  font-size: 20px;
+  margin-left: 20px;
+}
+
+.nav {
+    font-family: Helvetica;
+    font-weight: lighter;
+    padding-top: 20px;
+    margin-right: 40px;
+    margin-bottom: 20px;
+    gap: 50px;
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    font-size: 17px;
+    text-decoration: none;
+    color: gray;
+}
+
+.link {
+    text-decoration: none;
+    color: gray;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.overlay {
+    font-family: Helvetica;
+    font-weight: bold;
+    position: absolute;
+    z-index: 2;
+    color: white;
+    font-size: 79px;
+}
+
+.overlay2 {
+    font-family: Helvetica;
+    font-weight: lighter;
+    position: absolute;
+    margin-top: 175px;
+    z-index: 2;
+    color: white;
+    font-size: 19px;
+}
+
+.img1 {
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    object-fit: cover;
+    position: absolute;
+}
+
+.overdiv {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.div2 {
+    height: 500px;
+    width: 250px;
+    margin-left: 50px;
+    margin-top: 60px;
+    display: inline-block;
+}
+
+.extrathin {
+    font-family: Helvetica;
+    font-weight: lighter;
+    font-size: 17px;
+    color: gray;
+}
+
+.extrathick {
+    font-family: Helvetica;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 28px;
+    color: #010101;
+}
+
+.details {
+    font-family: Helvetica;
+    font-weight: lighter;
+    margin-top: 30px;
+    font-size: 20px;
+    color: gray;
+}
+
+.div3 {
+    display: flex;
+    flex-wrap: wrap;
+    height: 800px;
+    width: 900px;
+    margin-left: 50px;
+    margin-top: 60px;
+    row-gap: 0px;
+    column-gap: 20px;
+}
+
+.itemimg {
+    width: 286px;
+    height: 195px;
+    object-fit: cover;
+}
+
+.itemtitle {
+    font-family: Helvetica;
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 19px;
+    color: #010101;
+}
+
+.itemdetails {
+    font-family: Helvetica;
+    font-weight: lighter;
+    width: 285px;
+    margin-top: 30px;
+    font-size: 18px;
+    color: gray;
+}
